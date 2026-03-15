@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Symptom Checker Chat</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="app-shell">
+    <section class="hero">
+      <p class="eyebrow">Simple Health Triage</p>
+      <h1>Chat about symptoms and get a cautious first-pass assessment.</h1>
+      <p class="hero-copy">
+        This tool is not a doctor and does not provide medical diagnosis. It offers basic triage guidance and tells users when to seek urgent care.
+      </p>
+      <div class="alert-card">
+        <strong>Emergency warning:</strong>
+        If you have chest pain, trouble breathing, signs of stroke, severe bleeding, seizures, or thoughts of self-harm, call emergency services now.
+      </div>
+    </section>
+
+    <section class="chat-panel" aria-label="Symptom checker chat">
+      <div id="chatMessages" class="messages" role="log" aria-live="polite"></div>
+
+      <form id="chatForm" class="composer">
+        <label class="sr-only" for="userInput">Describe symptoms</label>
+        <textarea
+          id="userInput"
+          name="symptoms"
+          rows="3"
+          placeholder="Example: I have a sore throat, mild fever, and headache for 2 days."
+          required
+        ></textarea>
+        <div class="composer-footer">
+          <p class="composer-note">Include symptoms, duration, age, and anything severe.</p>
+          <button type="submit">Send</button>
+        </div>
+      </form>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
